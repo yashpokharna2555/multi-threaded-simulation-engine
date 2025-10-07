@@ -1,0 +1,19 @@
+# CMake build folders
+/build/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+
+# Compiled binaries
+*.exe
+*.obj
+*.o
+*.pdb
+
+# Logs and temp files
+*.log
+*.tmp
+
+# VSCode config (optional)
+.vscode/
